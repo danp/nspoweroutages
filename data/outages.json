@@ -8,11 +8,11 @@
         "val": 4
       },
       "etr": "2026-12-08T18:00:00-0400",
-      "start": "2026-12-07T17:47:55-0400"
+      "start": "2026-12-07T17:53:26-0400"
     },
     "geom": {
       "p": [
-        "mcjkGv|xrK"
+        "ot}lG~|hhK"
       ]
     },
     "id": "1",
@@ -23,17 +23,36 @@
       "cause": "High Winds",
       "cluster": false,
       "cust_a": {
-        "val": 587
+        "masked": true,
+        "val": 4
       },
-      "etr": "2026-12-08T05:30:00-0400",
-      "start": "2026-12-07T17:24:47-0400"
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:52:04-0400"
+    },
+    "geom": {
+      "p": [
+        "}{mrGl_chK"
+      ]
+    },
+    "id": "11",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Emergency Repair of Lines",
+      "cluster": false,
+      "cust_a": {
+        "val": 14
+      },
+      "etr": "2026-12-07T18:45:00-0400",
+      "start": "2026-12-07T17:40:22-0400"
     },
     "geom": {
       "a": [
-        "egarGxzjhKkCvy@kDj_@{@|FmHfHuV}ZsDih@eBctD|Dv@ng@n_BbFxj@"
+        "sjjlGb`niKym@bnA{HdGjq@i}AhE~E"
       ],
       "p": [
-        "qdbrGnujhK"
+        "qcklGjcoiK"
       ]
     },
     "id": "12",
@@ -47,12 +66,12 @@
         "masked": true,
         "val": 4
       },
-      "etr": "2026-12-08T17:45:00-0400",
-      "start": "2026-12-07T17:35:20-0400"
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:47:55-0400"
     },
     "geom": {
       "p": [
-        "ovarGn{jhK"
+        "mcjkGv|xrK"
       ]
     },
     "id": "13",
@@ -63,21 +82,60 @@
       "cause": "High Winds",
       "cluster": false,
       "cust_a": {
-        "val": 18
+        "val": 58
       },
       "etr": "2026-12-08T05:45:00-0400",
-      "start": "2026-12-07T17:16:19-0400"
+      "start": "2026-12-07T17:26:24-0400"
     },
     "geom": {
       "a": [
-        "{zkqGhhafKmQqReDyFzH~DpEdCjEhFTbFBvA"
+        "az|qGpcpgKgkDfVqDaEh`C{vBzb@diApGvP`CvI"
       ],
       "p": [
-        "gdlqGjz`fK"
+        "qg_rGliogK"
       ]
     },
     "id": "14",
     "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cluster": true,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "n_out": 2,
+      "outages": [
+        {
+          "cause": "High Winds",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-08T18:00:00-0400",
+          "start": "2026-12-07T17:52:33-0400"
+        },
+        {
+          "cause": "High Winds",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-08T17:45:00-0400",
+          "start": "2026-12-07T17:35:20-0400"
+        }
+      ]
+    },
+    "geom": {
+      "p": [
+        "ovarGn{jhK"
+      ]
+    },
+    "id": "14-1",
+    "title": "Area Outage"
   },
   {
     "desc": {
@@ -135,7 +193,7 @@
         "ovarG~sthK"
       ]
     },
-    "id": "14-1",
+    "id": "14-2",
     "title": "Area Outage"
   },
   {
@@ -172,7 +230,46 @@
         "wyarGfp~hK"
       ]
     },
-    "id": "14-2",
+    "id": "14-3",
+    "title": "Area Outage"
+  },
+  {
+    "desc": {
+      "cluster": true,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "n_out": 2,
+      "outages": [
+        {
+          "cause": "High Winds",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-08T17:45:00-0400",
+          "start": "2026-12-07T17:35:47-0400"
+        },
+        {
+          "cause": "High Winds",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-08T17:45:00-0400",
+          "start": "2026-12-07T17:30:07-0400"
+        }
+      ]
+    },
+    "geom": {
+      "p": [
+        "oserGlurhK"
+      ]
+    },
+    "id": "14-4",
     "title": "Area Outage"
   },
   {
@@ -211,7 +308,7 @@
         "_{ajGltwqK"
       ]
     },
-    "id": "14-4",
+    "id": "14-5",
     "title": "Area Outage"
   },
   {
@@ -248,7 +345,7 @@
         "uhemGf{}sK"
       ]
     },
-    "id": "14-5",
+    "id": "14-6",
     "title": "Area Outage"
   },
   {
@@ -287,224 +384,8 @@
         "_dsmGn}qiK"
       ]
     },
-    "id": "14-6",
+    "id": "14-7",
     "title": "Area Outage"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 8
-      },
-      "etr": "2026-12-08T05:45:00-0400",
-      "start": "2026-12-07T17:20:42-0400"
-    },
-    "geom": {
-      "p": [
-        "w_lqG~ipkK"
-      ]
-    },
-    "id": "15",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T17:13:36-0400"
-    },
-    "geom": {
-      "p": [
-        "_dmuG~xzeK"
-      ]
-    },
-    "id": "16",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 13
-      },
-      "etr": "2026-12-08T05:30:00-0400",
-      "start": "2026-12-07T17:16:00-0400"
-    },
-    "geom": {
-      "a": [
-        "qjpmGfgkkKqHpL}`@he@mD|D`R}YnC}DjX}W"
-      ],
-      "p": [
-        "cbqmGbblkK"
-      ]
-    },
-    "id": "17",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:45:00-0400",
-      "start": "2026-12-07T17:35:14-0400"
-    },
-    "geom": {
-      "p": [
-        "_ucrGlurhK"
-      ]
-    },
-    "id": "19",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 58
-      },
-      "etr": "2026-12-08T05:45:00-0400",
-      "start": "2026-12-07T17:26:24-0400"
-    },
-    "geom": {
-      "a": [
-        "az|qGpcpgKgkDfVqDaEh`C{vBzb@diApGvP`CvI"
-      ],
-      "p": [
-        "qg_rGliogK"
-      ]
-    },
-    "id": "2",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 21
-      },
-      "etr": "2026-12-08T05:45:00-0400",
-      "start": "2026-12-07T17:12:32-0400"
-    },
-    "geom": {
-      "a": [
-        "wnjpG~bahKoeAgIcEkAmCeA{KgNu@{EiAch@zzAn}@`EpN"
-      ],
-      "p": [
-        "ailpGvc`hK"
-      ]
-    },
-    "id": "20",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:45:00-0400",
-      "start": "2026-12-07T17:27:17-0400"
-    },
-    "geom": {
-      "p": [
-        "_{{qGnpogK"
-      ]
-    },
-    "id": "23",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:45:00-0400",
-      "start": "2026-12-07T17:01:23-0400"
-    },
-    "geom": {
-      "p": [
-        "_ucrG~sthK"
-      ]
-    },
-    "id": "25",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T17:27:10-0400"
-    },
-    "geom": {
-      "p": [
-        "oplnG~|elK"
-      ]
-    },
-    "id": "26",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 2747
-      },
-      "etr": "2026-12-08T01:30:00-0400",
-      "start": "2026-12-07T17:15:59-0400"
-    },
-    "geom": {
-      "a": [
-        "afbpG|n}bK_{JvvNkvC~k@{g@jIoXtDiWab@e]weD{GahLt`Slv@lRrE"
-      ],
-      "p": [
-        "ecopGp{ccK"
-      ]
-    },
-    "id": "27",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T17:22:16-0400"
-    },
-    "geom": {
-      "p": [
-        "ozrpGnyfcK"
-      ]
-    },
-    "id": "28",
-    "title": "Outage Information"
   },
   {
     "desc": {
@@ -522,295 +403,7 @@
         "_xbnG|ocjK"
       ]
     },
-    "id": "3",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "val": 13
-      },
-      "etr": "2026-12-08T05:00:00-0400",
-      "start": "2026-12-07T16:16:55-0400"
-    },
-    "geom": {
-      "a": [
-        "m~luGjszeKoW|uCUaMfDoq@`Jiw@fBmLrDsO"
-      ],
-      "p": [
-        "ammuGx_}eK"
-      ]
-    },
-    "id": "30",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T15:15:00-0400",
-      "start": "2026-12-07T15:11:42-0400"
-    },
-    "geom": {
-      "p": [
-        "quxmGtamjK"
-      ]
-    },
-    "id": "32",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T17:16:17-0400"
-    },
-    "geom": {
-      "p": [
-        "_bohG~`tnK"
-      ]
-    },
-    "id": "33",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T17:16:04-0400"
-    },
-    "geom": {
-      "p": [
-        "onbqGnal|J"
-      ]
-    },
-    "id": "34",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T15:45:00-0400",
-      "start": "2026-12-07T15:31:02-0400"
-    },
-    "geom": {
-      "p": [
-        "}rhmGlzujK"
-      ]
-    },
-    "id": "37",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T17:18:40-0400"
-    },
-    "geom": {
-      "p": [
-        "_ucrG~_ehK"
-      ]
-    },
-    "id": "39",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T00:00:00-0400",
-      "start": "2026-12-07T16:57:06-0400"
-    },
-    "geom": {
-      "p": [
-        "_zcwG~oxnJ"
-      ]
-    },
-    "id": "40",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T00:00:00-0400",
-      "start": "2026-12-07T16:45:19-0400"
-    },
-    "geom": {
-      "p": [
-        "{h{vGtwgnJ"
-      ]
-    },
-    "id": "41",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:15:00-0400",
-      "start": "2026-12-07T16:56:46-0400"
-    },
-    "geom": {
-      "p": [
-        "iefpGjujnK"
-      ]
-    },
-    "id": "42",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T16:45:00-0400",
-      "start": "2026-12-07T16:32:17-0400"
-    },
-    "geom": {
-      "p": [
-        "_oaiG`~rnK"
-      ]
-    },
-    "id": "43",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 7
-      },
-      "etr": "2026-12-08T05:00:00-0400",
-      "start": "2026-12-07T16:48:19-0400"
-    },
-    "geom": {
-      "p": [
-        "m{|nGbi|cK"
-      ]
-    },
-    "id": "44",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T16:15:00-0400",
-      "start": "2026-12-07T16:06:00-0400"
-    },
-    "geom": {
-      "p": [
-        "auzjG~r}mK"
-      ]
-    },
-    "id": "45",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T16:58:00-0400"
-    },
-    "geom": {
-      "p": [
-        "_{{qGn|_gK"
-      ]
-    },
-    "id": "46",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T05:15:00-0400",
-      "start": "2026-12-07T16:11:12-0400"
-    },
-    "geom": {
-      "p": [
-        "_plqGtg_eK"
-      ]
-    },
-    "id": "47",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 11
-      },
-      "etr": "2026-12-08T04:00:00-0400",
-      "start": "2026-12-07T15:38:56-0400"
-    },
-    "geom": {
-      "a": [
-        "srknGbdelK{YuVeFmGgCkEtD}BvYf]zDdK"
-      ],
-      "p": [
-        "qglnGhldlK"
-      ]
-    },
-    "id": "49",
+    "id": "15",
     "title": "Outage Information"
   },
   {
@@ -829,338 +422,7 @@
         "_eepGnhjnK"
       ]
     },
-    "id": "5",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T16:53:39-0400"
-    },
-    "geom": {
-      "p": [
-        "_tqoGn~idK"
-      ]
-    },
-    "id": "50",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T16:30:00-0400",
-      "start": "2026-12-07T16:24:27-0400"
-    },
-    "geom": {
-      "p": [
-        "_onnGnrvhK"
-      ]
-    },
-    "id": "51",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T16:07:24-0400"
-    },
-    "geom": {
-      "p": [
-        "_tqoGnfieK"
-      ]
-    },
-    "id": "52",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T16:06:07-0400"
-    },
-    "geom": {
-      "p": [
-        "o}npGn~fhK"
-      ]
-    },
-    "id": "53",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "val": 904
-      },
-      "etr": "2026-12-08T05:00:00-0400",
-      "start": "2026-12-07T16:20:16-0400"
-    },
-    "geom": {
-      "a": [
-        "qsntGvlvbK_zZtqh@qlQ{zSu_D}dLjDwH`cRqpSx~^liL"
-      ],
-      "p": [
-        "qdjuGdmacK"
-      ]
-    },
-    "id": "54",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T16:32:42-0400"
-    },
-    "geom": {
-      "p": [
-        "q{_oGzgsgK"
-      ]
-    },
-    "id": "55",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T15:43:15-0400"
-    },
-    "geom": {
-      "p": [
-        "ouooGnfieK"
-      ]
-    },
-    "id": "56",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:00:00-0400",
-      "start": "2026-12-07T16:49:05-0400"
-    },
-    "geom": {
-      "p": [
-        "_zlkGn|vrK"
-      ]
-    },
-    "id": "57",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T15:30:00-0400",
-      "start": "2026-12-07T15:19:44-0400"
-    },
-    "geom": {
-      "p": [
-        "_wzpGvafmK"
-      ]
-    },
-    "id": "59",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 1489
-      },
-      "etr": "2026-12-08T05:45:00-0400",
-      "start": "2026-12-07T17:40:11-0400"
-    },
-    "geom": {
-      "a": [
-        "}m}mGn{phK}e@ls@oyJjvMsbBvYqJ_@i\\cnBe`E}bYj^q_BtqFkyIlMaLpvB~Zp{EjmHty@lzCru@luHdHfx@"
-      ],
-      "p": [
-        "qqinGpgkhK"
-      ]
-    },
-    "id": "6",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds",
-      "cluster": false,
-      "cust_a": {
-        "val": 25
-      },
-      "etr": "2026-12-08T04:30:00-0400",
-      "start": "2026-12-07T16:16:19-0400"
-    },
-    "geom": {
-      "a": [
-        "_d~qG~lviKa@`G}@bDnA_JNeA"
-      ],
-      "p": [
-        "ie~qG`tviK"
-      ]
-    },
-    "id": "60",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-07T23:15:00-0400",
-      "start": "2026-12-07T16:13:41-0400"
-    },
-    "geom": {
-      "p": [
-        "ouiwGntrnJ"
-      ]
-    },
-    "id": "62",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-07T22:30:00-0400",
-      "start": "2026-12-07T15:56:41-0400"
-    },
-    "geom": {
-      "p": [
-        "o`exG~xlnJ"
-      ]
-    },
-    "id": "63",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-07T18:00:00-0400",
-      "start": "2026-12-07T10:07:00-0400"
-    },
-    "geom": {
-      "p": [
-        "_`boG~tlcK"
-      ]
-    },
-    "id": "66",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-08T17:30:00-0400",
-      "start": "2026-12-07T11:41:00-0400"
-    },
-    "geom": {
-      "p": [
-        "whmoGfzpnK"
-      ]
-    },
-    "id": "67",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "val": 8
-      },
-      "etr": "2026-12-13T19:30:00-0400",
-      "start": "2026-12-03T17:20:20-0400"
-    },
-    "geom": {
-      "a": [
-        "cvinG|z`gKe}BjiI_JY`@i`@bgCggH"
-      ],
-      "p": [
-        "solnGzpggK"
-      ]
-    },
-    "id": "68",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "",
-      "start": "2026-12-06T19:44:52-0400"
-    },
-    "geom": {
-      "p": [
-        "_vrxGn`cnJ"
-      ]
-    },
-    "id": "69",
+    "id": "17",
     "title": "Outage Information"
   },
   {
@@ -1181,26 +443,7 @@
         "wz}qGpjrjK"
       ]
     },
-    "id": "7",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Fire",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "",
-      "start": "2026-11-26T00:13:45-0400"
-    },
-    "geom": {
-      "p": [
-        "czcpG~_qdK"
-      ]
-    },
-    "id": "70",
+    "id": "18",
     "title": "Outage Information"
   },
   {
@@ -1219,7 +462,28 @@
         "_mdqGnvdkK"
       ]
     },
-    "id": "8",
+    "id": "19",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 2747
+      },
+      "etr": "2026-12-07T21:30:00-0400",
+      "start": "2026-12-07T17:15:59-0400"
+    },
+    "geom": {
+      "a": [
+        "afbpG|n}bK_{JvvNkvC~k@{g@jIoXtDiWab@e]weD{GahLt`Slv@lRrE"
+      ],
+      "p": [
+        "ecopGp{ccK"
+      ]
+    },
+    "id": "2",
     "title": "Outage Information"
   },
   {
@@ -1238,6 +502,880 @@
       ],
       "p": [
         "uy}qGh~xgK"
+      ]
+    },
+    "id": "20",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:45:00-0400",
+      "start": "2026-12-07T17:42:25-0400"
+    },
+    "geom": {
+      "p": [
+        "oserG~sthK"
+      ]
+    },
+    "id": "21",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 587
+      },
+      "etr": "2026-12-08T05:30:00-0400",
+      "start": "2026-12-07T17:24:47-0400"
+    },
+    "geom": {
+      "a": [
+        "egarGxzjhKkCvy@kDj_@{@|FmHfHuV}ZsDih@eBctD|Dv@ng@n_BbFxj@"
+      ],
+      "p": [
+        "qdbrGnujhK"
+      ]
+    },
+    "id": "23",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 18
+      },
+      "etr": "2026-12-08T05:45:00-0400",
+      "start": "2026-12-07T17:16:19-0400"
+    },
+    "geom": {
+      "a": [
+        "{zkqGhhafKmQqReDyFzH~DpEdCjEhFTbFBvA"
+      ],
+      "p": [
+        "gdlqGjz`fK"
+      ]
+    },
+    "id": "25",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T17:13:36-0400"
+    },
+    "geom": {
+      "p": [
+        "_dmuG~xzeK"
+      ]
+    },
+    "id": "26",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 13
+      },
+      "etr": "2026-12-08T05:30:00-0400",
+      "start": "2026-12-07T17:16:00-0400"
+    },
+    "geom": {
+      "a": [
+        "qjpmGfgkkKqHpL}`@he@mD|D`R}YnC}DjX}W"
+      ],
+      "p": [
+        "cbqmGbblkK"
+      ]
+    },
+    "id": "27",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:45:00-0400",
+      "start": "2026-12-07T17:35:14-0400"
+    },
+    "geom": {
+      "p": [
+        "_ucrGlurhK"
+      ]
+    },
+    "id": "29",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:52:58-0400"
+    },
+    "geom": {
+      "p": [
+        "_lorG~e}gK"
+      ]
+    },
+    "id": "3",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 21
+      },
+      "etr": "2026-12-08T05:45:00-0400",
+      "start": "2026-12-07T17:12:32-0400"
+    },
+    "geom": {
+      "a": [
+        "wnjpG~bahKoeAgIcEkAmCeA{KgNu@{EiAch@zzAn}@`EpN"
+      ],
+      "p": [
+        "ailpGvc`hK"
+      ]
+    },
+    "id": "30",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:45:00-0400",
+      "start": "2026-12-07T17:32:47-0400"
+    },
+    "geom": {
+      "p": [
+        "oserG~e}gK"
+      ]
+    },
+    "id": "31",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:45:00-0400",
+      "start": "2026-12-07T17:27:17-0400"
+    },
+    "geom": {
+      "p": [
+        "_{{qGnpogK"
+      ]
+    },
+    "id": "33",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:45:00-0400",
+      "start": "2026-12-07T17:01:23-0400"
+    },
+    "geom": {
+      "p": [
+        "_ucrG~sthK"
+      ]
+    },
+    "id": "35",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T17:27:10-0400"
+    },
+    "geom": {
+      "p": [
+        "oplnG~|elK"
+      ]
+    },
+    "id": "36",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T17:22:16-0400"
+    },
+    "geom": {
+      "p": [
+        "ozrpGnyfcK"
+      ]
+    },
+    "id": "37",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T01:15:00-0400",
+      "start": "2026-12-07T16:59:37-0400"
+    },
+    "geom": {
+      "p": [
+        "oserG~hygK"
+      ]
+    },
+    "id": "38",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "val": 13
+      },
+      "etr": "2026-12-08T05:00:00-0400",
+      "start": "2026-12-07T16:16:55-0400"
+    },
+    "geom": {
+      "a": [
+        "m~luGjszeKoW|uCUaMfDoq@`Jiw@fBmLrDsO"
+      ],
+      "p": [
+        "ammuGx_}eK"
+      ]
+    },
+    "id": "39",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:54:00-0400"
+    },
+    "geom": {
+      "p": [
+        "o`duGdqlfK"
+      ]
+    },
+    "id": "4",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T15:15:00-0400",
+      "start": "2026-12-07T15:11:42-0400"
+    },
+    "geom": {
+      "p": [
+        "quxmGtamjK"
+      ]
+    },
+    "id": "41",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T17:16:04-0400"
+    },
+    "geom": {
+      "p": [
+        "onbqGnal|J"
+      ]
+    },
+    "id": "42",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T17:18:40-0400"
+    },
+    "geom": {
+      "p": [
+        "_ucrG~_ehK"
+      ]
+    },
+    "id": "46",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:15:00-0400",
+      "start": "2026-12-07T16:56:46-0400"
+    },
+    "geom": {
+      "p": [
+        "iefpGjujnK"
+      ]
+    },
+    "id": "47",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T16:45:00-0400",
+      "start": "2026-12-07T16:32:17-0400"
+    },
+    "geom": {
+      "p": [
+        "_oaiG`~rnK"
+      ]
+    },
+    "id": "48",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 7
+      },
+      "etr": "2026-12-08T05:00:00-0400",
+      "start": "2026-12-07T16:48:19-0400"
+    },
+    "geom": {
+      "p": [
+        "m{|nGbi|cK"
+      ]
+    },
+    "id": "49",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:40:11-0400"
+    },
+    "geom": {
+      "p": [
+        "_xbnG|ylhK"
+      ]
+    },
+    "id": "5",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T16:15:00-0400",
+      "start": "2026-12-07T16:06:00-0400"
+    },
+    "geom": {
+      "p": [
+        "auzjG~r}mK"
+      ]
+    },
+    "id": "50",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:00:00-0400",
+      "start": "2026-12-07T16:58:00-0400"
+    },
+    "geom": {
+      "p": [
+        "_{{qGn|_gK"
+      ]
+    },
+    "id": "51",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T05:15:00-0400",
+      "start": "2026-12-07T16:11:12-0400"
+    },
+    "geom": {
+      "p": [
+        "_plqGtg_eK"
+      ]
+    },
+    "id": "52",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 11
+      },
+      "etr": "2026-12-08T04:00:00-0400",
+      "start": "2026-12-07T15:38:56-0400"
+    },
+    "geom": {
+      "a": [
+        "srknGbdelK{YuVeFmGgCkEtD}BvYf]zDdK"
+      ],
+      "p": [
+        "qglnGhldlK"
+      ]
+    },
+    "id": "54",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:00:00-0400",
+      "start": "2026-12-07T16:53:39-0400"
+    },
+    "geom": {
+      "p": [
+        "_tqoGn~idK"
+      ]
+    },
+    "id": "55",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T16:30:00-0400",
+      "start": "2026-12-07T16:24:27-0400"
+    },
+    "geom": {
+      "p": [
+        "_onnGnrvhK"
+      ]
+    },
+    "id": "56",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:00:00-0400",
+      "start": "2026-12-07T16:07:24-0400"
+    },
+    "geom": {
+      "p": [
+        "_tqoGnfieK"
+      ]
+    },
+    "id": "57",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:00:00-0400",
+      "start": "2026-12-07T16:06:07-0400"
+    },
+    "geom": {
+      "p": [
+        "o}npGn~fhK"
+      ]
+    },
+    "id": "58",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "val": 904
+      },
+      "etr": "2026-12-08T05:00:00-0400",
+      "start": "2026-12-07T16:20:16-0400"
+    },
+    "geom": {
+      "a": [
+        "qsntGvlvbK_zZtqh@qlQ{zSu_D}dLjDwH`cRqpSx~^liL"
+      ],
+      "p": [
+        "qdjuGdmacK"
+      ]
+    },
+    "id": "59",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 1488
+      },
+      "etr": "2026-12-08T05:45:00-0400",
+      "start": "2026-12-07T17:40:11-0400"
+    },
+    "geom": {
+      "a": [
+        "}m}mGn{phK}e@ls@oyJjvMsbBvYqJ_@i\\cnBe`E}bYj^q_BtqFkyIlMaLpvB~Zp{EjmHty@lzCru@luHdHfx@"
+      ],
+      "p": [
+        "qqinGpgkhK"
+      ]
+    },
+    "id": "6",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:00:00-0400",
+      "start": "2026-12-07T15:43:15-0400"
+    },
+    "geom": {
+      "p": [
+        "ouooGnfieK"
+      ]
+    },
+    "id": "60",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:00:00-0400",
+      "start": "2026-12-07T16:49:05-0400"
+    },
+    "geom": {
+      "p": [
+        "_zlkGn|vrK"
+      ]
+    },
+    "id": "61",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T15:30:00-0400",
+      "start": "2026-12-07T15:19:44-0400"
+    },
+    "geom": {
+      "p": [
+        "_wzpGvafmK"
+      ]
+    },
+    "id": "63",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "val": 25
+      },
+      "etr": "2026-12-08T04:30:00-0400",
+      "start": "2026-12-07T16:16:19-0400"
+    },
+    "geom": {
+      "a": [
+        "_d~qG~lviKa@`G}@bDnA_JNeA"
+      ],
+      "p": [
+        "ie~qG`tviK"
+      ]
+    },
+    "id": "64",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "",
+      "start": "2026-12-07T10:07:00-0400"
+    },
+    "geom": {
+      "p": [
+        "_`boG~tlcK"
+      ]
+    },
+    "id": "68",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T11:41:00-0400"
+    },
+    "geom": {
+      "p": [
+        "whmoGfzpnK"
+      ]
+    },
+    "id": "69",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:52:56-0400"
+    },
+    "geom": {
+      "p": [
+        "ormrGzobhK"
+      ]
+    },
+    "id": "7",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "val": 8
+      },
+      "etr": "2026-12-13T19:30:00-0400",
+      "start": "2026-12-03T17:20:20-0400"
+    },
+    "geom": {
+      "a": [
+        "cvinG|z`gKe}BjiI_JY`@i`@bgCggH"
+      ],
+      "p": [
+        "solnGzpggK"
+      ]
+    },
+    "id": "70",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "",
+      "start": "2026-12-06T19:44:52-0400"
+    },
+    "geom": {
+      "p": [
+        "_vrxGn`cnJ"
+      ]
+    },
+    "id": "71",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Fire",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "",
+      "start": "2026-11-26T00:13:45-0400"
+    },
+    "geom": {
+      "p": [
+        "czcpG~_qdK"
+      ]
+    },
+    "id": "72",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T18:00:00-0400",
+      "start": "2026-12-07T17:52:42-0400"
+    },
+    "geom": {
+      "p": [
+        "u|~lGhfdhK"
+      ]
+    },
+    "id": "8",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-08T17:30:00-0400",
+      "start": "2026-12-07T17:16:17-0400"
+    },
+    "geom": {
+      "p": [
+        "_bohG~`tnK"
       ]
     },
     "id": "9",
