@@ -1,21 +1,77 @@
 [
   {
     "desc": {
+      "cause": "Planned Maintenance",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-16T18:15:00-0400",
+      "start": "2026-12-16T14:12:05-0400"
+    },
+    "geom": {
+      "p": [
+        "s|rkGfttiK"
+      ]
+    },
+    "id": "10",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
       "cause": "Cause Being Investigated",
       "cluster": false,
       "cust_a": {
         "masked": true,
         "val": 4
       },
-      "etr": "2026-12-16T21:15:00-0400",
-      "start": "2026-12-16T14:04:26-0400"
+      "etr": "2026-12-16T20:00:00-0400",
+      "start": "2026-12-16T14:14:44-0400"
     },
     "geom": {
       "p": [
-        "_kwwGnqpvJ"
+        "_onnG~zdcK"
       ]
     },
-    "id": "10",
+    "id": "11",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "val": 9
+      },
+      "etr": "2026-12-16T20:00:00-0400",
+      "start": "2026-12-16T13:26:05-0400"
+    },
+    "geom": {
+      "p": [
+        "etmyGpqznJ"
+      ]
+    },
+    "id": "12",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "High Winds and Rain",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-16T17:45:00-0400",
+      "start": "2026-12-16T12:06:22-0400"
+    },
+    "geom": {
+      "p": [
+        "ohguGnik}J"
+      ]
+    },
+    "id": "13",
     "title": "Outage Information"
   },
   {
@@ -34,45 +90,76 @@
         "o{goGnhpfK"
       ]
     },
-    "id": "11",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-16T19:45:00-0400",
-      "start": "2026-12-16T13:49:23-0400"
-    },
-    "geom": {
-      "p": [
-        "mqplGdcxhK"
-      ]
-    },
-    "id": "12",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "val": 14
-      },
-      "etr": "2026-12-16T17:45:00-0400",
-      "start": "2026-12-16T13:27:22-0400"
-    },
-    "geom": {
-      "p": [
-        "yz_rGx}liK"
-      ]
-    },
     "id": "14",
     "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cluster": true,
+      "cust_a": {
+        "val": 5
+      },
+      "n_out": 5,
+      "outages": [
+        {
+          "cause": "Cause Being Investigated",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-16T19:45:00-0400",
+          "start": "2026-12-16T14:41:56-0400"
+        },
+        {
+          "cause": "Cause Being Investigated",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-16T19:45:00-0400",
+          "start": "2026-12-16T14:44:04-0400"
+        },
+        {
+          "cause": "Cause Being Investigated",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-16T19:45:00-0400",
+          "start": "2026-12-16T14:42:50-0400"
+        },
+        {
+          "cause": "Cause Being Investigated",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-16T19:45:00-0400",
+          "start": "2026-12-16T14:40:29-0400"
+        },
+        {
+          "cause": "Cause Being Investigated",
+          "cluster": false,
+          "cust_a": {
+            "masked": true,
+            "val": 4
+          },
+          "etr": "2026-12-16T19:45:00-0400",
+          "start": "2026-12-16T14:36:11-0400"
+        }
+      ]
+    },
+    "geom": {
+      "p": [
+        "_tqoG~zdcK"
+      ]
+    },
+    "id": "14-1",
+    "title": "Area Outage"
   },
   {
     "desc": {
@@ -110,57 +197,45 @@
         "_tqoGnvjcK"
       ]
     },
-    "id": "14-1",
+    "id": "14-2",
     "title": "Area Outage"
   },
   {
     "desc": {
-      "cluster": true,
+      "cause": "Cause Being Investigated",
+      "cluster": false,
       "cust_a": {
         "masked": true,
         "val": 4
       },
-      "n_out": 3,
-      "outages": [
-        {
-          "cause": "Cause Being Investigated",
-          "cluster": false,
-          "cust_a": {
-            "masked": true,
-            "val": 4
-          },
-          "etr": "2026-12-16T19:45:00-0400",
-          "start": "2026-12-16T14:40:29-0400"
-        },
-        {
-          "cause": "Cause Being Investigated",
-          "cluster": false,
-          "cust_a": {
-            "masked": true,
-            "val": 4
-          },
-          "etr": "2026-12-16T19:45:00-0400",
-          "start": "2026-12-16T14:36:11-0400"
-        },
-        {
-          "cause": "Cause Being Investigated",
-          "cluster": false,
-          "cust_a": {
-            "masked": true,
-            "val": 4
-          },
-          "etr": "2026-12-16T19:45:00-0400",
-          "start": "2026-12-16T14:35:11-0400"
-        }
-      ]
+      "etr": "2026-12-16T19:45:00-0400",
+      "start": "2026-12-16T13:49:23-0400"
     },
     "geom": {
       "p": [
-        "_tqoG~zdcK"
+        "mqplGdcxhK"
       ]
     },
-    "id": "14-2",
-    "title": "Area Outage"
+    "id": "15",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "val": 14
+      },
+      "etr": "2026-12-16T17:45:00-0400",
+      "start": "2026-12-16T13:27:22-0400"
+    },
+    "geom": {
+      "p": [
+        "yz_rGx}liK"
+      ]
+    },
+    "id": "17",
+    "title": "Outage Information"
   },
   {
     "desc": {
@@ -180,7 +255,7 @@
         "odguGvkj}J"
       ]
     },
-    "id": "16",
+    "id": "19",
     "title": "Outage Information"
   },
   {
@@ -199,7 +274,7 @@
         "_n_hG~kooK"
       ]
     },
-    "id": "17",
+    "id": "20",
     "title": "Outage Information"
   },
   {
@@ -218,7 +293,7 @@
         "oshnG~qmgK"
       ]
     },
-    "id": "18",
+    "id": "21",
     "title": "Outage Information"
   },
   {
@@ -229,7 +304,7 @@
         "masked": true,
         "val": 4
       },
-      "etr": "2026-12-16T14:45:00-0400",
+      "etr": "2026-12-16T17:45:00-0400",
       "start": "2026-12-15T09:28:54-0400"
     },
     "geom": {
@@ -237,7 +312,26 @@
         "crqoGxqffK"
       ]
     },
-    "id": "19",
+    "id": "4",
+    "title": "Outage Information"
+  },
+  {
+    "desc": {
+      "cause": "Cause Being Investigated",
+      "cluster": false,
+      "cust_a": {
+        "masked": true,
+        "val": 4
+      },
+      "etr": "2026-12-16T21:15:00-0400",
+      "start": "2026-12-16T14:04:26-0400"
+    },
+    "geom": {
+      "p": [
+        "_kwwGnqpvJ"
+      ]
+    },
+    "id": "5",
     "title": "Outage Information"
   },
   {
@@ -256,82 +350,7 @@
         "ouooG~zdcK"
       ]
     },
-    "id": "3",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Planned Maintenance",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-16T18:15:00-0400",
-      "start": "2026-12-16T14:12:05-0400"
-    },
-    "geom": {
-      "p": [
-        "s|rkGfttiK"
-      ]
-    },
-    "id": "6",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-16T20:00:00-0400",
-      "start": "2026-12-16T14:14:44-0400"
-    },
-    "geom": {
-      "p": [
-        "_onnG~zdcK"
-      ]
-    },
-    "id": "7",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "Cause Being Investigated",
-      "cluster": false,
-      "cust_a": {
-        "val": 9
-      },
-      "etr": "2026-12-16T20:00:00-0400",
-      "start": "2026-12-16T13:26:05-0400"
-    },
-    "geom": {
-      "p": [
-        "etmyGpqznJ"
-      ]
-    },
     "id": "8",
-    "title": "Outage Information"
-  },
-  {
-    "desc": {
-      "cause": "High Winds and Rain",
-      "cluster": false,
-      "cust_a": {
-        "masked": true,
-        "val": 4
-      },
-      "etr": "2026-12-16T17:45:00-0400",
-      "start": "2026-12-16T12:06:22-0400"
-    },
-    "geom": {
-      "p": [
-        "ohguGnik}J"
-      ]
-    },
-    "id": "9",
     "title": "Outage Information"
   }
 ]
